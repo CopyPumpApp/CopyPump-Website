@@ -1,27 +1,22 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-18T05:52:13.571Z",
+  "updatedAt": "2026-12-18T13:18:21.199Z",
   "mode": "AUTONOMOUS_DATA_ONLY",
   "project": {
     "state": "ok",
-    "checkedAt": "2026-12-18T05:52:09Z",
+    "checkedAt": "2026-12-18T13:18:19Z",
     "source": "CopyPumpApp/CopyPump/docs/PUBLIC_MILESTONES.json",
     "changed": false
   },
   "radar": {
     "schemaVersion": 1,
-    "checkedAt": "2026-12-18T05:52:09.589Z",
+    "checkedAt": "2026-12-18T13:18:19.369Z",
     "source": "Solana getSignatureStatuses",
-    "state": "attention",
+    "state": "ok",
     "checkedObservations": 4,
     "webObservations": 14,
-    "verifiedObservations": 3,
-    "mismatches": [
-      {
-        "id": "finalized-but-failed",
-        "reason": "LIVE_STATUS_MISSING"
-      }
-    ],
+    "verifiedObservations": 4,
+    "mismatches": [],
     "providers": [
       {
         "cluster": "mainnet-beta",
@@ -32,14 +27,14 @@
     ],
     "discovery": {
       "schemaVersion": 1,
-      "checkedAt": "2026-12-18T05:52:13Z",
+      "checkedAt": "2026-12-18T13:18:21Z",
       "source": "Public RSS + Kimi editorial bridge",
       "importanceThreshold": 72,
       "state": "pending",
       "reason": "EXTERNAL_RSS_KIMI_BRIDGE",
       "published": false
     },
-    "changed": false
+    "changed": true
   },
   "guard": {
     "coreUiFrozen": true,
