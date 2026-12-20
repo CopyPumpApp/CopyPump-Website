@@ -1,17 +1,16 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-20T12:50:07.516Z",
+  "updatedAt": "2026-12-20T21:54:15.830Z",
   "mode": "AUTONOMOUS_DATA_ONLY",
   "project": {
-    "state": "unavailable",
-    "checkedAt": "2026-12-20T12:50:06Z",
+    "state": "ok",
+    "checkedAt": "2026-12-20T21:54:14Z",
     "source": "CopyPumpApp/CopyPump/docs/PUBLIC_MILESTONES.json",
-    "detail": "GitHub HTTP 403",
     "changed": false
   },
   "radar": {
     "schemaVersion": 1,
-    "checkedAt": "2026-12-20T12:50:06.715Z",
+    "checkedAt": "2026-12-20T21:54:14.839Z",
     "source": "Solana getSignatureStatuses",
     "state": "ok",
     "checkedObservations": 4,
@@ -28,7 +27,7 @@
     ],
     "discovery": {
       "schemaVersion": 1,
-      "checkedAt": "2026-12-20T12:50:07Z",
+      "checkedAt": "2026-12-20T21:54:15Z",
       "source": "Public RSS + Kimi editorial bridge",
       "importanceThreshold": 72,
       "state": "pending",
