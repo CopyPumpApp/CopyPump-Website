@@ -1,33 +1,40 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-24T19:13:29.387Z",
+  "updatedAt": "2026-12-25T06:55:15.812Z",
   "mode": "AUTONOMOUS_DATA_ONLY",
   "project": {
     "state": "ok",
-    "checkedAt": "2026-12-24T19:13:13Z",
+    "checkedAt": "2026-12-25T06:55:14Z",
     "source": "CopyPumpApp/CopyPump/docs/PUBLIC_MILESTONES.json",
     "changed": false
   },
   "radar": {
     "schemaVersion": 1,
-    "checkedAt": "2026-12-24T19:13:14.187Z",
+    "checkedAt": "2026-12-25T06:55:14.870Z",
     "source": "Solana getSignatureStatuses",
-    "state": "unavailable",
-    "checkedObservations": 0,
-    "webObservations": 0,
-    "verifiedObservations": 0,
+    "state": "ok",
+    "checkedObservations": 4,
+    "webObservations": 14,
+    "verifiedObservations": 4,
     "mismatches": [],
-    "detail": "The operation was aborted due to timeout",
+    "providers": [
+      {
+        "cluster": "mainnet-beta",
+        "endpoint": "https://api.mainnet-beta.solana.com",
+        "ok": true,
+        "count": 4
+      }
+    ],
     "discovery": {
       "schemaVersion": 1,
-      "checkedAt": "2026-12-24T19:13:29Z",
+      "checkedAt": "2026-12-25T06:55:15Z",
       "source": "Public RSS + Kimi editorial bridge",
       "importanceThreshold": 72,
       "state": "pending",
       "reason": "EXTERNAL_RSS_KIMI_BRIDGE",
       "published": false
     },
-    "changed": false
+    "changed": true
   },
   "guard": {
     "coreUiFrozen": true,
